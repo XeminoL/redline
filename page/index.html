@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redline, the notebook that marks your algebra</title>
+<meta name="description" content="Write a solution one step per line. Redline underlines in red the first line that is no longer equal to the one above. Runs in your browser, nothing is sent anywhere.">
+<meta property="og:title" content="Redline">
+<meta property="og:description" content="The notebook that underlines the first wrong step of your algebra.">
+<meta property="og:image" content="https://xeminol.github.io/redline/card.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+<header>
+  <h1>Redline</h1>
+  <p>Write a solution one step per line. The first line that stops being equal to the one above gets a red line.</p>
+</header>
+<main>
+  <section class="desk">
+    <label for="steps">Your working</label>
+    <textarea id="steps" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+    <p class="hint">Type it the way you would on a calculator: <code>3x^2 + 2x</code>, <code>sqrt(x)</code>, <code>sin x</code>, <code>ln x</code>, <code>pi</code>. A blank line starts a new problem. Lines with one <code>=</code> are equations.</p>
+    <p class="tries">Try: <button type="button" data-try="expand">expanding</button> <button type="button" data-try="solve">solving</button> <button type="button" data-try="trig">a trig identity</button> <button type="button" data-try="clear">a blank page</button></p>
+  </section>
+  <section class="paper" aria-live="polite">
+    <div id="page"><p class="waiting">Getting the pen ready...</p></div>
+  </section>
+</main>
+<footer>
+  <p><span class="key red">red</span> not equal to the line above. <span class="key amber">orange</span> can't be sure, or the step let in an extra solution. Nothing you type leaves this page; your working stays in this browser only.</p>
+  <p><a href="https://github.com/XeminoL/redline">Source</a></p>
+</footer>
+<script src="redline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

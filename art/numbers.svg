@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Cambria, 'STIX Two Text', Georgia, serif">
+<rect width="760" height="330" fill="#fbf8f0"/>
+<line x1="0" y1="68" x2="760" y2="68" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="102" x2="760" y2="102" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="136" x2="760" y2="136" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="170" x2="760" y2="170" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="204" x2="760" y2="204" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="238" x2="760" y2="238" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="272" x2="760" y2="272" stroke="#cfdcea" stroke-width="1"/>
+<line x1="0" y1="306" x2="760" y2="306" stroke="#cfdcea" stroke-width="1"/>
+<line x1="70" y1="0" x2="70" y2="330" stroke="#e3a3a3" stroke-width="2"/>
+<text x="92" y="44" font-size="20" fill="#1d2a4a">Put the same made-up number into each line</text>
+<text x="150" y="94" font-size="21" font-style="italic" fill="#1d2a4a" text-anchor="middle">x</text>
+<text x="290" y="94" font-size="21" font-style="italic" fill="#1d2a4a" text-anchor="middle">(x + 1)²</text>
+<text x="470" y="94" font-size="21" font-style="italic" fill="#1d2a4a" text-anchor="middle">x² + 2x + 1</text>
+<text x="650" y="94" font-size="21" font-style="italic" fill="#1d2a4a" text-anchor="middle">x² + 1</text>
+<text x="150" y="128" font-size="21" fill="#1d2a4a" text-anchor="middle">0.6</text>
+<text x="290" y="128" font-size="21" fill="#1d2a4a" text-anchor="middle">2.56</text>
+<text x="470" y="128" font-size="21" fill="#1d2a4a" text-anchor="middle">2.56</text>
+<text x="650" y="128" font-size="21" fill="#1d2a4a" text-anchor="middle">1.36</text>
+<text x="150" y="162" font-size="21" fill="#1d2a4a" text-anchor="middle">1.37</text>
+<text x="290" y="162" font-size="21" fill="#1d2a4a" text-anchor="middle">5.6169</text>
+<text x="470" y="162" font-size="21" fill="#1d2a4a" text-anchor="middle">5.6169</text>
+<text x="650" y="162" font-size="21" fill="#1d2a4a" text-anchor="middle">2.8769</text>
+<text x="150" y="196" font-size="21" fill="#1d2a4a" text-anchor="middle">2.4</text>
+<text x="290" y="196" font-size="21" fill="#1d2a4a" text-anchor="middle">11.56</text>
+<text x="470" y="196" font-size="21" fill="#1d2a4a" text-anchor="middle">11.56</text>
+<text x="650" y="196" font-size="21" fill="#1d2a4a" text-anchor="middle">6.76</text>
+<ellipse cx="650" cy="155" rx="62" ry="58" fill="none" stroke="#c3261f" stroke-width="3" transform="rotate(-4 650 155)"/>
+<text x="92" y="262" font-size="19" fill="#1d2a4a">Always the same answer: the step is fine.</text>
+<text x="92" y="296" font-size="19" fill="#c3261f">A different answer: that line gets the red line.</text>
+</svg>

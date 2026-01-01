@@ -1,0 +1,33 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "native",
+      "generator": "Ninja",
+      "binaryDir": "build/native",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" }
+    },
+    {
+      "name": "web",
+      "generator": "Ninja",
+      "binaryDir": "build/web",
+      "toolchainFile": "$env{EMSDK}/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release", "CMAKE_CROSSCOMPILING_EMULATOR": "node" }
+    },
+    {
+      "name": "checked",
+      "inherits": "web",
+      "binaryDir": "build/checked",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "REDLINE_SANITIZE": "ON" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "native", "configurePreset": "native" },
+    { "name": "web", "configurePreset": "web" },
+    { "name": "checked", "configurePreset": "checked" }
+  ],
+  "testPresets": [
+    { "name": "native", "configurePreset": "native", "output": { "outputOnFailure": true } },
+    { "name": "checked", "configurePreset": "checked", "output": { "outputOnFailure": true } }
+  ]
+}

@@ -1,0 +1,4 @@
+build/
+trials/cache/
+notes/
+__pycache__/
